@@ -1,0 +1,5 @@
+{
+	"config": "tomato-qos",
+	"init": "tomato-qos",
+	"affects": [ "firewall" ]
+}

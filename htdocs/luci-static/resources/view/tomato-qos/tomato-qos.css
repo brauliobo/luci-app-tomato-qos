@@ -1,0 +1,185 @@
+.tomato-qos-shell {
+	max-width: 1500px;
+}
+
+.tomato-qos-banner {
+	border-left: 4px solid #d8a400;
+	margin: 0 0 1rem;
+	padding: .8rem 1rem;
+	background: var(--background-color-high, #f8f8f8);
+}
+
+.tomato-qos-banner.is-ok {
+	border-left-color: #4a9b54;
+}
+
+.tomato-qos-toolbar,
+.tomato-qos-filters,
+.tomato-qos-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .65rem;
+	align-items: end;
+	margin: .9rem 0;
+}
+
+.tomato-qos-toolbar label,
+.tomato-qos-filters label {
+	display: grid;
+	gap: .25rem;
+	font-size: .88rem;
+}
+
+.tomato-qos-toolbar select,
+.tomato-qos-toolbar input,
+.tomato-qos-filters select,
+.tomato-qos-filters input {
+	min-height: 2rem;
+}
+
+.tomato-qos-monitor-grid,
+.tomato-qos-chart-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 1rem;
+	margin: 1rem 0;
+}
+
+.tomato-qos-card {
+	border: 1px solid var(--border-color-medium, #bbb);
+	padding: 1rem;
+	background: var(--background-color-high, #fff);
+}
+
+.tomato-qos-card h3 {
+	margin-top: 0;
+}
+
+.tomato-qos-pie {
+	width: min(100%, 260px);
+	display: block;
+	margin: auto;
+}
+
+.tomato-qos-pie path,
+.tomato-qos-clickable {
+	cursor: pointer;
+}
+
+.tomato-qos-pie path:focus,
+.tomato-qos-clickable:focus {
+	outline: 2px solid currentColor;
+	outline-offset: 2px;
+}
+
+.tomato-qos-table-wrap {
+	overflow-x: auto;
+}
+
+.tomato-qos-table {
+	width: 100%;
+	border-collapse: collapse;
+}
+
+.tomato-qos-table th,
+.tomato-qos-table td {
+	padding: .5rem;
+	border-bottom: 1px solid var(--border-color-medium, #bbb);
+	text-align: left;
+	vertical-align: top;
+}
+
+.tomato-qos-table .numeric {
+	text-align: right;
+	font-variant-numeric: tabular-nums;
+}
+
+.tomato-qos-queue-table {
+	min-width: 1050px;
+}
+
+.tomato-qos-queue-raw {
+	max-height: 14rem;
+	overflow: auto;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+	background: var(--background-color-high, #f8f8f8);
+	border: 1px solid var(--border-color-medium, #bbb);
+	padding: .65rem;
+}
+
+.tomato-qos-confirm {
+	display: flex;
+	gap: .55rem;
+	align-items: flex-start;
+	margin: 1rem 0;
+}
+
+.tomato-qos-class-swatch {
+	display: inline-block;
+	width: .85rem;
+	height: .85rem;
+	border-radius: 50%;
+	margin-right: .4rem;
+	vertical-align: -.1rem;
+}
+
+.tomato-qos-muted {
+	color: var(--text-color-low, #666);
+}
+
+.tomato-qos-error {
+	color: #a11;
+	font-weight: 600;
+}
+
+.tomato-qos-note {
+	font-size: .88rem;
+	color: var(--text-color-low, #555);
+}
+
+.tomato-qos-endpoint {
+	white-space: nowrap;
+}
+
+.tomato-qos-shortcuts button {
+	margin-left: .3rem;
+	padding: .1rem .35rem;
+	font-size: .8rem;
+}
+
+.tomato-qos-switch-warning {
+	border: 1px solid #d8a400;
+	padding: .75rem;
+	margin-bottom: 1rem;
+}
+
+@media (max-width: 700px) {
+	.tomato-qos-queue-table {
+		min-width: 0;
+	}
+
+	.tomato-qos-table thead {
+		display: none;
+	}
+
+	.tomato-qos-table tr,
+	.tomato-qos-table td {
+		display: block;
+	}
+
+	.tomato-qos-table tr {
+		border-bottom: 2px solid var(--border-color-medium, #bbb);
+		padding: .35rem 0;
+	}
+
+	.tomato-qos-table td::before {
+		content: attr(data-label);
+		display: block;
+		font-weight: 600;
+	}
+
+	.tomato-qos-table .numeric {
+		text-align: left;
+	}
+}

@@ -1,0 +1,12 @@
+node_modules/
+demo/node_modules/
+demo/*.mp4
+demo/*.gif
+*.apk
+*.adb
+*.o
+*.js.o
+*.css.o
+*.py[cod]
+__pycache__/
+test-results/

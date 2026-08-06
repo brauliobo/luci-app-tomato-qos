@@ -1,0 +1,87 @@
+{
+	"admin/network/tomato-qos": {
+		"title": "Tomato QoS",
+		"order": 650,
+		"action": {
+			"type": "firstchild"
+		}
+	},
+	"admin/network/tomato-qos/basic": {
+		"title": "Basic Settings",
+		"order": 10,
+		"action": {
+			"type": "view",
+			"path": "tomato-qos/basic"
+		},
+		"depends": {
+			"acl": [
+				"luci-app-tomato-qos"
+			]
+		}
+	},
+	"admin/network/tomato-qos/classification": {
+		"title": "Classification",
+		"order": 20,
+		"action": {
+			"type": "view",
+			"path": "tomato-qos/classification"
+		},
+		"depends": {
+			"acl": [
+				"luci-app-tomato-qos"
+			]
+		}
+	},
+	"admin/network/tomato-qos/graphs": {
+		"title": "View Graphs",
+		"order": 30,
+		"action": {
+			"type": "view",
+			"path": "tomato-qos/graphs"
+		},
+		"depends": {
+			"acl": [
+				"luci-app-tomato-qos"
+			]
+		}
+	},
+	"admin/network/tomato-qos/details": {
+		"title": "View Details",
+		"order": 40,
+		"action": {
+			"type": "view",
+			"path": "tomato-qos/details"
+		},
+		"depends": {
+			"acl": [
+				"luci-app-tomato-qos"
+			]
+		}
+	},
+	"admin/network/tomato-qos/rates": {
+		"title": "Transfer Rates",
+		"order": 50,
+		"action": {
+			"type": "view",
+			"path": "tomato-qos/rates"
+		},
+		"depends": {
+			"acl": [
+				"luci-app-tomato-qos"
+			]
+		}
+	},
+	"admin/network/tomato-qos/limiter": {
+		"title": "Bandwidth Limiter",
+		"order": 60,
+		"action": {
+			"type": "view",
+			"path": "tomato-qos/limiter"
+		},
+		"depends": {
+			"acl": [
+				"luci-app-tomato-qos"
+			]
+		}
+	}
+}

@@ -1,0 +1,58 @@
+{
+	"luci-app-tomato-qos": {
+		"description": "Grant configuration and runtime access for luci-app-tomato-qos",
+		"read": {
+			"ubus": {
+				"tomato-qos": [
+					"status",
+					"capabilities",
+					"graphs",
+					"queue_stats",
+					"connections",
+					"rates",
+					"reverse_lookup",
+					"diagnostics",
+					"sqm_preview",
+					"validate"
+				]
+			},
+			"uci": [
+				"tomato-qos",
+				"network",
+				"firewall",
+				"dhcp",
+				"pbr",
+				"mwan4"
+			]
+		},
+		"write": {
+			"ubus": {
+				"tomato-qos": [
+					"control",
+					"rebuild",
+					"sqm_import"
+				]
+			},
+			"uci": [
+				"tomato-qos"
+			]
+		}
+	},
+	"luci-app-tomato-qos-status": {
+		"description": "Grant read-only Tomato QoS runtime access",
+		"read": {
+			"ubus": {
+				"tomato-qos": [
+					"status",
+					"capabilities",
+					"graphs",
+					"queue_stats",
+					"connections",
+					"rates",
+					"reverse_lookup",
+					"diagnostics"
+				]
+			}
+		}
+	}
+}
