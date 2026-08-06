@@ -4,7 +4,7 @@ LuCI frontend for the `tomato-qos` service. It provides six pages under
 `Network -> Tomato QoS`: Basic Settings, Classification, View Graphs, View
 Details, Transfer Rates, and Bandwidth Limiter.
 
-![Animated LuCI tour](assets/tomato-qos-demo.gif)
+![LuCI Tomato QoS page tour](assets/tomato-qos-demo.gif)
 
 ## Install
 
